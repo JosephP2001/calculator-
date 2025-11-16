@@ -1,0 +1,41 @@
+
+.calculator {
+  background: #2f2f2f;
+  padding: 20px;
+}
+
+.display {
+  background: #1a1a1a;
+  color: #ffffff;
+  font-size: 2rem;
+  margin-bottom: 20px;  /* lower space */
+  display: flex;
+  justify-content: flex-end;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  background: #404040;
+  color: #ffffff;
+  padding: 10px;
+}
+
+
+.btn.equals {
+  grid-column: span 3;
+}
+
+.btn.equals:hover {
+  background: #5dd879;
+}
